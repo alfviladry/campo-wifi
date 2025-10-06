@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Campo & WiFi · Residencias rurales “blended”</title>
+  <meta name="description" content="Vive rural, trabaja global: residencias en el campo con conectividad garantizada, comunidad y actividades. Prueba la vida rural sin desconexión." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Paleta mínima de marca
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              green: '#2F6B3F',  /* verde naturaleza */
+              blue:  '#3A6EA5',  /* azul conectividad */
+              sand:  '#F5F0E6',  /* beige cálido */
+              earth: '#C2A25D'   /* ocre tierra */
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Utilidades pequeñas */
+    .container-pad { padding-left: clamp(1rem, 6vw, 3rem); padding-right: clamp(1rem, 6vw, 3rem); }
+    .backdrop { backdrop-filter: blur(6px); }
+    .shadow-soft { box-shadow: 0 10px 25px rgba(0,0,0,.12); }
+    /* Imágenes hero/cover */
+    .hero-cover {
+      background-size: cover; background-position: center;
+      background-image: url('vista-aerea-del-paisaje-rural-y-gran-mansion.jpg');
+    }
+  </style>
+</head>
+<body class="bg-brand-sand text-stone-800 selection:bg-brand-blue selection:text-white">
+  <!-- Barra superior -->
+  <header class="w-full sticky top-0 z-40 bg-white/80 backdrop shadow">
+    <div class="max-w-7xl mx-auto container-pad flex items-center justify-between h-16">
+      <div class="flex items-center gap-3">
+        <span class="inline-flex h-9 w-9 rounded-lg bg-brand-green/10 items-center justify-center">
+          <!-- Icono arbol+wifi -->
+          <svg viewBox="0 0 24 24" class="h-5 w-5 text-brand-green" fill="currentColor" aria-hidden="true">
+            <path d="M12 2a6 6 0 0 0-6 6c0 .7.1 1.4.4 2h-.4a4 4 0 0 0 0 8h2v4h8v-4h2a4 4 0 0 0 0-8h-.4c.3-.6.4-1.3.4-2a6 6 0 0 0-6-6Zm0 4a4 4 0 0 1 4 4c0 .7-.2 1.3-.5 1.9l-1.3-.7c.2-.4.3-.8.3-1.2a2.5 2.5 0 1 0-5 0c0 .4.1.8.3 1.2l-1.3.7c-.3-.6-.5-1.2-.5-1.9a4 4 0 0 1 4-4Z"/>
+          </svg>
+        </span>
+        <span class="font-bold tracking-tight text-lg text-stone-900">Campo & WiFi</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#valor" class="hover:text-brand-green">Por qué</a>
+        <a href="#galeria" class="hover:text-brand-green">Fotos</a>
+        <a href="#como" class="hover:text-brand-green">Cómo funciona</a>
+        <a href="#contacto" class="inline-flex items-center px-4 py-2 rounded-lg bg-brand-green text-white hover:bg-brand-green/90 shadow-soft">Quiero información</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-cover relative">
+    <div class="absolute inset-0 bg-gradient-to-b from-black/35 via-black/25 to-black/45"></div>
+    <div class="max-w-7xl mx-auto container-pad relative z-10 py-28 md:py-40 text-white">
+      <div class="max-w-3xl">
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
+          Vive rural. <span class="text-brand-blue">Trabaja global.</span>
+        </h1>
+        <p class="mt-5 text-lg md:text-xl text-white/90">
+          Residencias “blended” en el campo con <b>conectividad garantizada</b>, comunidad y actividades.
+          Prueba el cambio de vida sin perder tu ritmo profesional.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#contacto" class="px-6 py-3 rounded-xl bg-brand-blue text-white hover:bg-brand-blue/90 shadow-soft">Solicitar plaza</a>
+          <a href="#valor" class="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20">Saber más</a>
+        </div>
+        <div class="mt-10 grid grid-cols-3 gap-3 max-w-xl">
+          <img src="vista-aerea-de-la-zona-residencial.jpg" alt="Paisaje rural" class="h-28 w-full object-cover rounded-lg border border-white/20">
+          <img src="agricultor-cuidando-los-cultivos.jpg" alt="Vida en el campo" class="h-28 w-full object-cover rounded-lg border border-white/20">
+          <img src="feliz-pareja-joven-inconformista-elegante-enamorado-caminando-con-perro-en-campo.jpg" alt="Comunidad" class="h-28 w-full object-cover rounded-lg border border-white/20">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección valor -->
+  <section id="valor" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto container-pad">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold text-stone-900">¿Por qué <span class="text-brand-green">Campo & WiFi</span>?</h2>
+          <p class="mt-4 text-stone-600">Residencias curadas para personas que desean <b>probar la vida rural</b> sin desconexión: internet con SLA (fibra o satélite), espacios de trabajo, actividades de bienestar y una comunidad local que te acompaña.</p>
+          <ul class="mt-6 space-y-3 text-stone-700">
+            <li class="flex gap-3"><span class="mt-1 h-5 w-5 rounded-full bg-brand-green/10 text-brand-green inline-flex items-center justify-center">✔</span> Conectividad auditada y <b>backup satelital</b>.</li>
+            <li class="flex gap-3"><span class="mt-1 h-5 w-5 rounded-full bg-brand-green/10 text-brand-green inline-flex items-center justify-center">✔</span> Programación semanal: <b>cowork</b>, yoga, talleres, rutas.</li>
+            <li class="flex gap-3"><span class="mt-1 h-5 w-5 rounded-full bg-brand-green/10 text-brand-green inline-flex items-center justify-center">✔</span> Estancias <b>4–12 semanas</b> con onboarding y soporte.</li>
+            <li class="flex gap-3"><span class="mt-1 h-5 w-5 rounded-full bg-brand-green/10 text-brand-green inline-flex items-center justify-center">✔</span> Integración local: productores, artesanos y vecinos.</li>
+          </ul>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <img src="paisaje-natural-con-casa-antigua.jpg" class="w-full h-56 object-cover rounded-xl shadow-soft" alt="Casa rural" />
+          <img src="la-agricultora-llevando-heno-para-sus-caballos.jpg" class="w-full h-56 object-cover rounded-xl shadow-soft" alt="Actividades rurales" />
+          <img src="vista-aerea-del-paisaje-rural-y-gran-mansion.jpg" class="w-full h-56 object-cover rounded-xl shadow-soft col-span-2" alt="Entorno natural" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo funciona -->
+  <section id="como" class="py-20 bg-brand-green/5">
+    <div class="max-w-7xl mx-auto container-pad">
+      <h2 class="text-3xl md:text-4xl font-bold text-stone-900">Cómo funciona</h2>
+      <div class="mt-10 grid md:grid-cols-4 gap-6">
+        <div class="p-6 bg-white rounded-xl shadow-soft">
+          <h3 class="font-semibold">1) Solicita plaza</h3>
+          <p class="mt-2 text-sm text-stone-600">Completa el formulario y cuéntanos tus necesidades.</p>
+        </div>
+        <div class="p-6 bg-white rounded-xl shadow-soft">
+          <h3 class="font-semibold">2) Pre-boarding</h3>
+          <p class="mt-2 text-sm text-stone-600">Verificamos conectividad, te asignamos buddy y agenda inicial.</p>
+        </div>
+        <div class="p-6 bg-white rounded-xl shadow-soft">
+          <h3 class="font-semibold">3) Estancia 4–12 semanas</h3>
+          <p class="mt-2 text-sm text-stone-600">Cowork, bienestar y actividades locales cada semana.</p>
+        </div>
+        <div class="p-6 bg-white rounded-xl shadow-soft">
+          <h3 class="font-semibold">4) Evaluación</h3>
+          <p class="mt-2 text-sm text-stone-600">Feedback, ampliación opcional o siguiente destino.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería -->
+  <section id="galeria" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto container-pad">
+      <div class="flex items-end justify-between mb-8">
+        <h2 class="text-3xl md:text-4xl font-bold text-stone-900">Un vistazo</h2>
+        <a href="#contacto" class="hidden md:inline-flex px-5 py-2 rounded-lg bg-brand-blue text-white hover:bg-brand-blue/90 shadow-soft">Quiero información</a>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <img src="vista-aerea-de-la-zona-residencial.jpg" class="w-full h-60 object-cover rounded-xl" alt="Zona residencial" />
+        <img src="agricultor-cuidando-los-cultivos.jpg" class="w-full h-60 object-cover rounded-xl" alt="Cuidado de cultivos" />
+        <img src="feliz-pareja-joven-inconformista-elegante-enamorado-caminando-con-perro-en-campo.jpg" class="w-full h-60 object-cover rounded-xl" alt="Comunidad y naturaleza" />
+        <img src="paisaje-natural-con-casa-antigua.jpg" class="w-full h-60 object-cover rounded-xl" alt="Entorno rural" />
+        <img src="la-agricultora-llevando-heno-para-sus-caballos.jpg" class="w-full h-60 object-cover rounded-xl" alt="Actividades" />
+        <img src="vista-aerea-del-paisaje-rural-y-gran-mansion.jpg" class="w-full h-60 object-cover rounded-xl" alt="Residencia" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario -->
+  <section id="contacto" class="py-20 bg-brand-green/5">
+    <div class="max-w-4xl mx-auto container-pad">
+      <div class="bg-white rounded-2xl p-8 md:p-10 shadow-soft">
+        <h2 class="text-3xl font-bold text-stone-900">Solicita plaza o información</h2>
+        <p class="mt-2 text-stone-600">Te responderemos desde <a href="mailto:elvila70@gmail.com" class="text-brand-blue underline">elvila70@gmail.com</a>.</p>
+
+        <form id="leadForm" class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-5">
+          <!-- Datos básicos -->
+          <div>
+            <label class="block text-sm font-medium">Nombre completo</label>
+            <input name="name" required placeholder="Tu nombre y apellidos" class="mt-1 w-full rounded-lg border border-stone-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-blue" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium">Email</label>
+            <input type="email" name="email" required placeholder="tu@correo.com" class="mt-1 w-full rounded-lg border border-stone-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-blue" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium">Teléfono</label>
+            <input name="phone" placeholder="+34 600 000 000" class="mt-1 w-full rounded-lg border border-stone-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-blue" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium">Preferencia de fechas</label>
+            <input type="text" name="dates" placeholder="p.ej. mayo–junio, 6–8 semanas" class="mt-1 w-full rounded-lg border border-stone-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-blue" />
+          </div>
+
+          <!-- Selecciones -->
+          <div class="md:col-span-2 grid md:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-sm font-medium">Perfil</label>
+              <select name="persona" class="mt-1 w-full rounded-lg border border-stone-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-blue">
+                <option value="urbanita">Urbanita quemado</option>
+                <option value="autosuficiente">Autosuficiente aspiracional</option>
+                <option value="emprendedor">Emprendedor rural</option>
+                <option value="pragmatico">Pragmático/experimentador</option>
+                <option value="remoto">Profesional remoto</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-medium">Intereses</label>
+              <select name="interests" multiple class="mt-1 w-full rounded-lg border border-stone-300 px-3 py-2 h-[44px] focus:outline-none focus:ring-2 focus:ring-brand-blue">
+                <option>Yoga / bienestar</option>
+                <option>Huerto / animales</option>
+                <option>Cowork / networking</option>
+                <option>Rutas / naturaleza</option>
+                <option>Retiro creativo</option>
+              </select>
+              <p class="text-xs text-stone-500 mt-1">Mantén Ctrl/Cmd para seleccionar varias opciones.</p>
+            </div>
+          </div>
+
+          <div class="md:col-span-2">
+            <label class="block text-sm font-medium">Mensaje</label>
+            <textarea name="message" rows="4" placeholder="Cuéntanos qué necesitas para tu estancia…" class="mt-1 w-full rounded-lg border border-stone-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-blue"></textarea>
+          </div>
+
+          <div class="md:col-span-2 flex items-start gap-3">
+            <input id="privacy" type="checkbox" required class="mt-1 h-4 w-4 rounded border-stone-300" />
+            <label for="privacy" class="text-sm text-stone-600">He leído y acepto la <a target="_blank" href="#" class="underline">política de privacidad</a>.</label>
+          </div>
+
+          <div class="md:col-span-2 flex flex-wrap items-center gap-4">
+            <button type="submit" class="px-6 py-3 rounded-xl bg-brand-green text-white hover:bg-brand-green/90 shadow-soft">Enviar solicitud</button>
+            <span id="formStatus" class="text-sm"></span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 bg-white border-t">
+    <div class="max-w-7xl mx-auto container-pad flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-sm text-stone-600">© <span id="year"></span> Campo & WiFi — Vive rural, trabaja global.</p>
+      <a href="mailto:elvila70@gmail.com" class="text-sm text-brand-blue underline">elvila70@gmail.com</a>
+    </div>
+  </footer>
+
+  <script>
+    // ======== Configura tu endpoint aquí ========
+    // Pega aquí el endpoint real (por ejemplo, de tu backend, Make, Zapier, etc.)
+    const ENDPOINT = ""; // <-- EJ: "https://tu-endpoint.com/form"
+    // ============================================
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('leadForm');
+    const statusEl = document.getElementById('formStatus');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      statusEl.textContent = "";
+      const data = Object.fromEntries(new FormData(form).entries());
+      // Añadimos metadatos útiles
+      data.source = 'Landing Campo & WiFi';
+      data.contact_email_to = 'elvila70@gmail.com';
+
+      if (!ENDPOINT) {
+        statusEl.textContent = "⚠️ Añade tu ENDPOINT en la parte inferior del HTML (const ENDPOINT).";
+        statusEl.className = "text-sm text-amber-600";
+        return;
+      }
+
+      try {
+        statusEl.textContent = "Enviando…";
+        statusEl.className = "text-sm text-stone-600";
+        const res = await fetch(ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(data)
+        });
+        if (!res.ok) throw new Error('Error en la respuesta');
+        form.reset();
+        statusEl.textContent = "✅ ¡Solicitud enviada! Te contactaremos por email.";
+        statusEl.className = "text-sm text-emerald-700";
+      } catch (err) {
+        statusEl.textContent = "❌ No se pudo enviar. Revisa tu conexión o inténtalo más tarde.";
+        statusEl.className = "text-sm text-red-600";
+      }
+    });
+  </script>
+</body>
+</html>
